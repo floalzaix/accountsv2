@@ -21,7 +21,7 @@ services:
     build: ./frontend
     restart: unless-stopped
     ports:
-      - "8084:8080"
+      - "127.0.0.1:8084:8080"
     networks:
       - accounts-v2-network
 
@@ -36,7 +36,7 @@ services:
       - ./.env:/app/.env:ro
 
     ports:
-      - "5054:5050"
+      - "127.0.0.1:5054:5050"
     networks:
       - accounts-v2-network
 
